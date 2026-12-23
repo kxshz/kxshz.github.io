@@ -1,1 +1,1 @@
-https://hx.s.gy/
+[hx.s.gy](https://hx.s.gy/)
